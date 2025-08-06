@@ -1,0 +1,71 @@
+.headerContainer {
+  display: flex;
+  padding: 20px;
+  padding-right: 20px;
+  justify-content: space-around;
+  align-items: center;
+  gap: 90px;
+}
+
+.developer {
+  display: flex;
+  gap: 10px;
+
+  p {
+    font-size: 23px;
+  }
+}
+
+.links {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin-right: 30px;
+
+  a {
+    text-decoration: none;
+    position: relative;
+    color: #000;
+    font-size: 18px;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 50%;
+      width: 0;
+      height: 2px;
+      background-color: #000;
+      transform: translateX(-50%);
+      transition: width 0.3s ease;
+    }
+
+    &:hover::after {
+      width: 100%;
+    }
+  }
+}
+
+.btn {
+  display: flex;
+  gap: 20px;
+}
+
+.contact {
+  border: none;
+  background-color: black;
+  font-size: 16px;
+  border-radius: 20px;
+  padding: 10px;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+}
+
+.colorMode {
+  padding-top: 5px;
+  border: solid black 1px;
+  background: transparent;
+  border-radius: 100px;
+  width: 40px;
+  cursor: pointer;
+}
